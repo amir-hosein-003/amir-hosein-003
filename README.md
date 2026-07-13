@@ -54,7 +54,7 @@ I'm currently deep-diving into **advanced NestJS**, **design patterns**, and bac
 <a href="mailto:ah.kanani003@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://t.me/amir_h_8220">
+<a href="https://t.me/amir_h_228">
   <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 <a href="https://amirhoseinkanani.vercel.app">
